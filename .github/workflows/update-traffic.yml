@@ -1,0 +1,29 @@
+name: Update Traffic History
+
+on:
+  schedule:
+    - cron: '20 5 * * *' # Daily at 05:20 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-traffic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Record views and clones for every public repo
+        env:
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: python3 .github/scripts/update_traffic.py
+
+      - name: Commit updated traffic history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add stats/traffic.json
+          git diff --staged --quiet || git commit -m "chore(stats): update traffic history"
+          git pull --rebase
+          git push
