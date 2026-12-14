@@ -51,7 +51,8 @@ on it, and build open-source tools for it.
 | :--- | :--- | :--- |
 | **Domain-Driven Data and AI Platforms** | *IET Software*, 2026 | [![Published](https://img.shields.io/badge/Published-2EA44F?style=flat-square)](https://doi.org/10.1049/sfw2/4364820) |
 | **Bounded Contexts or Graph Communities? Partitioning Enterprise Knowledge Graphs for Governed Retrieval** | *IEEE CCWC 2027* | ![Accepted](https://img.shields.io/badge/Accepted-1F6FEB?style=flat-square) [code](https://github.com/akshaysharma1088/governed-kg-retrieval) |
-| **Fix or Page?** The PipeMend study of LLM agents repairing data pipelines | SSRN preprint | [![Preprint](https://img.shields.io/badge/Preprint-8250DF?style=flat-square)](https://papers.ssrn.com/abstract=7653521) |
+| **Responsible credit line increase using fairness aware, explainable and governed machine learning** | *Discover Artificial Intelligence* (Springer Nature), 2026 | [![Published](https://img.shields.io/badge/Published-2EA44F?style=flat-square)](https://doi.org/10.1007/s44163-026-02957-8) |
+| **Green Jobs, Wrong Data: Source-Grounded Verification of Data Pipeline Changes** | *Springer TAIMMA 2027* | ![Accepted](https://img.shields.io/badge/Accepted-1F6FEB?style=flat-square) [code](https://github.com/akshaysharma1088/pipeverify) |
 
 More research code: [fraudrag](https://github.com/akshaysharma1088/fraudrag) (knowledge-graph RAG for financial fraud) and [bird-dissatisfaction-research](https://github.com/akshaysharma1088/bird-dissatisfaction-research) (detecting customer dissatisfaction mid-conversation). Full list on [Google Scholar](https://scholar.google.com/citations?hl=en&user=r3B6c_UAAAAJ).
 
@@ -59,6 +60,7 @@ More research code: [fraudrag](https://github.com/akshaysharma1088/fraudrag) (kn
 
 ### 🎤 Speaking
 
+- **IET AI Network webinar** (online, February 9, 2027): [*DataRanger: Building an AI Agent That Only Repairs Data It Can Prove*](https://events.theiet.org/events/dataranger-building-an-ai-agent-that-only-repairs-data-it-can-prove/)
 - **Invited keynote, TAIMMA 2027** (online, March 2027): *When AI Agents Touch Production Data: Lessons from Building and Verifying LLM-Driven Data Systems*
 - **Conf42 Chaos Engineering 2026**: *Your Monitors Approved Every Bad Fix: What Happened When AI Agents Repaired 64 Broken Pipelines*
 - Earlier talks at Dreamforce, The Economist and a Snowflake workshop. Topics and bookings on [Sessionize](https://sessionize.com/akshaysharma10/).
@@ -67,6 +69,9 @@ More research code: [fraudrag](https://github.com/akshaysharma1088/fraudrag) (kn
 
 #3 [Top AI Writer on HackerNoon](https://hackernoon.com/c/ai/writers) (November 2026).
 
+- [Your AI Agent Inherits Every Shortcut in Your Data Platform](https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/) (O'Reilly Radar)
+- [5 Lessons in AI Context Engineering: Why More Context Is Not Better](https://engineering.salesforce.com/5-lessons-in-ai-context-engineering-why-more-context-is-not-better/) (Salesforce Engineering Blog)
+- [Three Selects and a Clone: Letting an Agent Repair a Snowflake Table Without Touching It](https://medium.com/snowflake/three-selects-and-a-clone-letting-an-agent-repair-a-snowflake-table-without-touching-it-4217b32773c5) (Snowflake Builders Blog)
 - [Benchmarking Claude Haiku, Sonnet, and Opus on 64 Broken Data Pipelines](https://hackernoon.com/benchmarking-claude-haiku-sonnet-and-opus-on-64-broken-data-pipelines) (HackerNoon)
 - [How to Evaluate Snowflake Cortex Embedding Models for Enterprise Search](https://hackernoon.com/how-to-evaluate-snowflake-cortex-embedding-models-for-enterprise-search) (HackerNoon)
 - More on [DZone](https://dzone.com/users/5620337/akshaysharma1088.html), [HackerNoon](https://hackernoon.com/about/akshaysharma10) and [dev.to](https://dev.to/akshaysharma10)
@@ -74,7 +79,7 @@ More research code: [fraudrag](https://github.com/akshaysharma1088/fraudrag) (kn
 ### 🤝 Reviewing and community
 
 - Peer reviewer for *IEEE Access* and *IEEE IT Professional* (reviews recorded on [ORCID](https://orcid.org/0009-0009-5718-2187))
-- Technical Program Committee, TAIMMA 2027
+- Technical Program Committee, Springer TAIMMA 2027
 - Hackathon judge (RevolutionUC, LA Hacks and others), and mentor at the USC AI Hackathon and CodePath
 
 ### 🌄 Beyond engineering
