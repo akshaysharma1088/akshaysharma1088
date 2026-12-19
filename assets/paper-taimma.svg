@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" role="img" aria-label="Green Jobs, Wrong Data, SPRINGER TAIMMA  ·  2027, Accepted">
+<rect width="880" height="260" rx="22" fill="#E0DAFB"/>
+<circle cx="790" cy="50" r="110" fill="#7C3AED" opacity=".3"/><circle cx="840" cy="220" r="52" fill="#7C3AED" opacity=".45"/>
+<text x="40" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="2" fill="#1F2937" opacity=".7">SPRINGER TAIMMA  ·  2027</text>
+<text x="40" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#1F2937">Green Jobs,</text>
+<text x="40" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-style="italic" fill="#1F2937">Wrong Data</text>
+<rect x="40" y="196" width="136" height="38" rx="19" fill="#DBEAFE"/>
+<text x="108.0" y="221" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1D4ED8">Accepted</text>
+</svg>
