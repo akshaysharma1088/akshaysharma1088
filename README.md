@@ -1,4 +1,8 @@
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-name-dark.svg"><img src="assets/hero-name.svg" width="100%" alt="Akshay Sharma, Lead Member of Technical Staff at Salesforce, IEEE Senior Member"></picture>
+</p>
+
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero.svg" width="100%" alt="Akshay Sharma. When an AI agent changes your data, prove the change was right."></picture>
 </p>
 
