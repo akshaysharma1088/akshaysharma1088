@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Akshay Sharma. When an AI agent changes your data, prove the change was right.">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero.svg" width="100%" alt="Akshay Sharma. When an AI agent changes your data, prove the change was right."></picture>
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="15+ years in data engineering, 2 tools published on PyPI, 4 papers published or accepted, IEEE Senior Member">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats.svg" width="100%" alt="15+ years in data engineering, 2 tools published on PyPI, 4 papers published or accepted, IEEE Senior Member"></picture>
 </p>
 
 <p align="center">
-  <a href="https://akshaysharma1088.github.io"><img src="assets/btn-website.svg" alt="Website" height="44"></a>
+  <a href="https://akshaysharma1088.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-website-dark.svg"><img src="assets/btn-website.svg" alt="Website" height="44"></picture></a>
   <a href="https://www.linkedin.com/in/akshay-sharma-1088/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>
   <a href="https://scholar.google.com/citations?hl=en&user=r3B6c_UAAAAJ"><img src="assets/btn-scholar.svg" alt="Google Scholar" height="44"></a>
   <a href="https://orcid.org/0009-0009-5718-2187"><img src="assets/btn-orcid.svg" alt="ORCID" height="44"></a>
@@ -28,32 +28,32 @@ on it, and build open-source tools for it.
 <a href="https://github.com/akshaysharma1088/dataranger"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/akshaysharma1088/akshaysharma1088/main/stats/ecosystem_badge.json&style=flat-square" alt="Downloads of DataRanger and pipeverify"/></a>
 <a href="https://www.bestpractices.dev/projects/16714"><img src="https://www.bestpractices.dev/projects/16714/badge" alt="OpenSSF Best Practices"/></a>
 
-<a href="https://github.com/akshaysharma1088/dataranger"><img src="assets/proj-dataranger.svg" width="100%" alt="DataRanger: fixes only what it can prove"></a>
+<a href="https://github.com/akshaysharma1088/dataranger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-dataranger-dark.svg"><img src="assets/proj-dataranger.svg" width="100%" alt="DataRanger: fixes only what it can prove"></picture></a>
 
 **[DataRanger](https://github.com/akshaysharma1088/dataranger)** patrols your tables after data lands, finds what broke, and applies a fix only when it reconciles with the source system's own totals. Everything else goes to a person, with the evidence. Works with Snowflake, dbt, DuckDB, Postgres, a GitHub Action and MCP. <a href="https://pypi.org/project/dataranger/"><img src="https://img.shields.io/pypi/v/dataranger?style=flat-square&label=pypi" alt="PyPI" align="absmiddle"/></a>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/akshaysharma1088/pipeverify"><img src="assets/proj-pipeverify.svg" width="100%" alt="pipeverify"></a>
+<a href="https://github.com/akshaysharma1088/pipeverify"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-pipeverify-dark.svg"><img src="assets/proj-pipeverify.svg" width="100%" alt="pipeverify"></picture></a>
 <p><b><a href="https://github.com/akshaysharma1088/pipeverify">pipeverify</a></b><br>
 Checks a pipeline change before it merges. Compares a table before and after the change, and against its raw source, and returns pass, review or block.<br>
 <a href="https://pypi.org/project/pipeverify/"><img src="https://img.shields.io/pypi/v/pipeverify?style=flat-square&label=pypi" alt="PyPI"/></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/akshaysharma1088/dbt-dataranger"><img src="assets/proj-dbt-dataranger.svg" width="100%" alt="dbt-dataranger"></a>
+<a href="https://github.com/akshaysharma1088/dbt-dataranger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-dbt-dataranger-dark.svg"><img src="assets/proj-dbt-dataranger.svg" width="100%" alt="dbt-dataranger"></picture></a>
 <p><b><a href="https://github.com/akshaysharma1088/dbt-dataranger">dbt-dataranger</a></b><br>
 A dbt package that reconciles a model with the raw table it was built from, day by day. Catches a join that fans out or a unit change while every dbt test stays green.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/akshaysharma1088/pipemend"><img src="assets/proj-pipemend.svg" width="100%" alt="PipeMend"></a>
+<a href="https://github.com/akshaysharma1088/pipemend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-pipemend-dark.svg"><img src="assets/proj-pipemend.svg" width="100%" alt="PipeMend"></picture></a>
 <p><b><a href="https://github.com/akshaysharma1088/pipemend">PipeMend</a></b><br>
 A benchmark of 64 broken pipelines repaired by LLM agents. Production-style monitors approved every harmful fix the agents made.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/akshaysharma1088/etl-transbench"><img src="assets/proj-etl-transbench.svg" width="100%" alt="ETL-TransBench"></a>
+<a href="https://github.com/akshaysharma1088/etl-transbench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-etl-transbench-dark.svg"><img src="assets/proj-etl-transbench.svg" width="100%" alt="ETL-TransBench"></picture></a>
 <p><b><a href="https://github.com/akshaysharma1088/etl-transbench">ETL-TransBench</a></b><br>
 A benchmark and agentic framework for translating legacy ETL into modern dataflows, with executable checks for each task.</p>
 </td>
@@ -65,21 +65,21 @@ A benchmark and agentic framework for translating legacy ETL into modern dataflo
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://doi.org/10.1049/sfw2/4364820"><img src="assets/paper-iet.svg" width="100%" alt="Domain-Driven Data and AI Platforms, IET Software 2026, published"></a>
+<a href="https://doi.org/10.1049/sfw2/4364820"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-iet-dark.svg"><img src="assets/paper-iet.svg" width="100%" alt="Domain-Driven Data and AI Platforms, IET Software 2026, published"></picture></a>
 <p><b><a href="https://doi.org/10.1049/sfw2/4364820">Domain-Driven Data and AI Platforms</a></b><br><i>IET Software</i>, 2026</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/akshaysharma1088/governed-kg-retrieval"><img src="assets/paper-ccwc.svg" width="100%" alt="Bounded Contexts or Graph Communities, IEEE CCWC 2027, accepted"></a>
+<a href="https://github.com/akshaysharma1088/governed-kg-retrieval"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-ccwc-dark.svg"><img src="assets/paper-ccwc.svg" width="100%" alt="Bounded Contexts or Graph Communities, IEEE CCWC 2027, accepted"></picture></a>
 <p><b><a href="https://github.com/akshaysharma1088/governed-kg-retrieval">Bounded Contexts or Graph Communities? Partitioning Enterprise Knowledge Graphs for Governed Retrieval</a></b><br><i>IEEE CCWC 2027</i> (code linked)</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://doi.org/10.1007/s44163-026-02957-8"><img src="assets/paper-discover.svg" width="100%" alt="Responsible credit line increase, Discover Artificial Intelligence 2026, published"></a>
+<a href="https://doi.org/10.1007/s44163-026-02957-8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-discover-dark.svg"><img src="assets/paper-discover.svg" width="100%" alt="Responsible credit line increase, Discover Artificial Intelligence 2026, published"></picture></a>
 <p><b><a href="https://doi.org/10.1007/s44163-026-02957-8">Responsible credit line increase using fairness aware, explainable and governed machine learning</a></b><br><i>Discover Artificial Intelligence</i> (Springer Nature), 2026</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/akshaysharma1088/pipeverify"><img src="assets/paper-taimma.svg" width="100%" alt="Green Jobs, Wrong Data, Springer TAIMMA 2027, accepted"></a>
+<a href="https://github.com/akshaysharma1088/pipeverify"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-taimma-dark.svg"><img src="assets/paper-taimma.svg" width="100%" alt="Green Jobs, Wrong Data, Springer TAIMMA 2027, accepted"></picture></a>
 <p><b><a href="https://github.com/akshaysharma1088/pipeverify">Green Jobs, Wrong Data: Source-Grounded Verification of Data Pipeline Changes</a></b><br><i>Springer TAIMMA 2027</i> (code linked)</p>
 </td>
 </tr>
