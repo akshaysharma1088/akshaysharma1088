@@ -93,33 +93,88 @@ More research code: [fraudrag](https://github.com/akshaysharma1088/fraudrag) (kn
 
 ## Speaking
 
-| When | Where | Talk |
-| :--- | :--- | :--- |
-| Jan 4, 2027 | IEEE CCWC 2027 | Paper presentation: *Bounded Contexts or Graph Communities? Partitioning Enterprise Knowledge Graphs for Governed Retrieval* |
-| Feb 9, 2027 | IET AI Network webinar (online) | [*DataRanger: Building an AI Agent That Only Repairs Data It Can Prove*](https://events.theiet.org/events/dataranger-building-an-ai-agent-that-only-repairs-data-it-can-prove/) |
-| March 2027 | Springer TAIMMA 2027 (online) | Invited keynote: *When AI Agents Touch Production Data: Lessons from Building and Verifying LLM-Driven Data Systems* |
-| 2026 | Conf42 Chaos Engineering | *Your Monitors Approved Every Bad Fix: What Happened When AI Agents Repaired 64 Broken Pipelines* |
+<table>
+<tr>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/talk-ccwc-dark.svg"><img src="assets/talk-ccwc.svg" width="100%" alt="IEEE CCWC 2027, January 4, paper presentation"></picture>
+<p><b>Bounded Contexts or Graph Communities? Partitioning Enterprise Knowledge Graphs for Governed Retrieval</b></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://events.theiet.org/events/dataranger-building-an-ai-agent-that-only-repairs-data-it-can-prove/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/talk-iet-dark.svg"><img src="assets/talk-iet.svg" width="100%" alt="IET AI Network webinar, February 9, 2027"></picture></a>
+<p><b><a href="https://events.theiet.org/events/dataranger-building-an-ai-agent-that-only-repairs-data-it-can-prove/">DataRanger: Building an AI Agent That Only Repairs Data It Can Prove</a></b></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/talk-taimma-dark.svg"><img src="assets/talk-taimma.svg" width="100%" alt="Springer TAIMMA 2027, March, invited keynote"></picture>
+<p><b>When AI Agents Touch Production Data: Lessons from Building and Verifying LLM-Driven Data Systems</b></p>
+</td>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/talk-conf42-dark.svg"><img src="assets/talk-conf42.svg" width="100%" alt="Conf42 Chaos Engineering, 2026"></picture>
+<p><b>Your Monitors Approved Every Bad Fix: What Happened When AI Agents Repaired 64 Broken Pipelines</b></p>
+</td>
+</tr>
+</table>
 
 Earlier talks at Dreamforce, The Economist and a Snowflake workshop. Topics and bookings on [Sessionize](https://sessionize.com/akshaysharma10/).
 
 ## Writing
 
-Ranked [#3 Top AI Writer on HackerNoon](https://hackernoon.com/c/ai/writers) (November 2026).
+<p><a href="https://hackernoon.com/c/ai/writers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-rank-dark.svg"><img src="assets/write-rank.svg" height="56" alt="Ranked number 3 Top AI Writer on HackerNoon, November 2026"></picture></a></p>
 
-- [Your AI Agent Inherits Every Shortcut in Your Data Platform](https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/) (O'Reilly Radar)
-- [5 Lessons in AI Context Engineering: Why More Context Is Not Better](https://engineering.salesforce.com/5-lessons-in-ai-context-engineering-why-more-context-is-not-better/) (Salesforce Engineering Blog)
-- [Three Selects and a Clone: Letting an Agent Repair a Snowflake Table Without Touching It](https://medium.com/snowflake/three-selects-and-a-clone-letting-an-agent-repair-a-snowflake-table-without-touching-it-4217b32773c5) (Snowflake Builders Blog)
-- [Benchmarking Claude Haiku, Sonnet, and Opus on 64 Broken Data Pipelines](https://hackernoon.com/benchmarking-claude-haiku-sonnet-and-opus-on-64-broken-data-pipelines) (HackerNoon)
-- [How to Evaluate Snowflake Cortex Embedding Models for Enterprise Search](https://hackernoon.com/how-to-evaluate-snowflake-cortex-embedding-models-for-enterprise-search) (HackerNoon)
-- More on [DZone](https://dzone.com/users/5620337/akshaysharma1088.html), [HackerNoon](https://hackernoon.com/about/akshaysharma10) and [dev.to](https://dev.to/akshaysharma10)
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-oreilly-dark.svg"><img src="assets/write-oreilly.svg" width="100%" alt="O'Reilly Radar"></picture></a>
+<p><b><a href="https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/">Your AI Agent Inherits Every Shortcut in Your Data Platform</a></b></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://engineering.salesforce.com/5-lessons-in-ai-context-engineering-why-more-context-is-not-better/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-salesforce-dark.svg"><img src="assets/write-salesforce.svg" width="100%" alt="Salesforce Engineering Blog"></picture></a>
+<p><b><a href="https://engineering.salesforce.com/5-lessons-in-ai-context-engineering-why-more-context-is-not-better/">5 Lessons in AI Context Engineering: Why More Context Is Not Better</a></b></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://medium.com/snowflake/three-selects-and-a-clone-letting-an-agent-repair-a-snowflake-table-without-touching-it-4217b32773c5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-snowflake-dark.svg"><img src="assets/write-snowflake.svg" width="100%" alt="Snowflake Builders Blog"></picture></a>
+<p><b><a href="https://medium.com/snowflake/three-selects-and-a-clone-letting-an-agent-repair-a-snowflake-table-without-touching-it-4217b32773c5">Three Selects and a Clone: Letting an Agent Repair a Snowflake Table Without Touching It</a></b></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://hackernoon.com/benchmarking-claude-haiku-sonnet-and-opus-on-64-broken-data-pipelines"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-hn1-dark.svg"><img src="assets/write-hn1.svg" width="100%" alt="HackerNoon"></picture></a>
+<p><b><a href="https://hackernoon.com/benchmarking-claude-haiku-sonnet-and-opus-on-64-broken-data-pipelines">Benchmarking Claude Haiku, Sonnet, and Opus on 64 Broken Data Pipelines</a></b></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://hackernoon.com/how-to-evaluate-snowflake-cortex-embedding-models-for-enterprise-search"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-hn2-dark.svg"><img src="assets/write-hn2.svg" width="100%" alt="HackerNoon"></picture></a>
+<p><b><a href="https://hackernoon.com/how-to-evaluate-snowflake-cortex-embedding-models-for-enterprise-search">How to Evaluate Snowflake Cortex Embedding Models for Enterprise Search</a></b></p>
+</td>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-more-dark.svg"><img src="assets/write-more.svg" width="100%" alt="More writing on DZone, HackerNoon and dev.to"></picture>
+<p><b>More articles</b><br><a href="https://dzone.com/users/5620337/akshaysharma1088.html">DZone</a> · <a href="https://hackernoon.com/about/akshaysharma10">HackerNoon</a> · <a href="https://dev.to/akshaysharma10">dev.to</a></p>
+</td>
+</tr>
+</table>
 
 ## Reviewing and community
 
-- Peer reviewer for *IEEE Access* and *IEEE IT Professional* (reviews recorded on [ORCID](https://orcid.org/0009-0009-5718-2187))
-- Technical Program Committee, Springer TAIMMA 2027
-- Hackathon judge (RevolutionUC, LA Hacks and others), and mentor at the USC AI Hackathon and CodePath
+<table>
+<tr>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rev-peer-dark.svg"><img src="assets/rev-peer.svg" width="100%" alt="Peer reviewer for IEEE Access and IEEE IT Professional"></picture>
+<p>Reviews recorded on <a href="https://orcid.org/0009-0009-5718-2187">ORCID</a></p>
+</td>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rev-tpc-dark.svg"><img src="assets/rev-tpc.svg" width="100%" alt="Technical Program Committee, Springer TAIMMA 2027"></picture>
+<p></p>
+</td>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rev-judge-dark.svg"><img src="assets/rev-judge.svg" width="100%" alt="Hackathon judge and mentor"></picture>
+<p></p>
+</td>
+</tr>
+</table>
 
 ## Beyond engineering
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/park-banner-dark.svg"><img src="assets/park-banner.svg" width="100%" alt="64 of 64 US national parks, visited with my family"></picture></p>
 
 Outside work, I travel with my family. We have visited all 64 US national parks: the original 63
 by September 2026, finishing at Acadia, and the newest park a few weeks after it was designated.
