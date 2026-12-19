@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" role="img" aria-label="Bounded Contexts or Graph Communities?, IEEE CCWC  ·  2027, Accepted"><style>
+.fb{transform-box:fill-box;transform-origin:center}
+@keyframes fa{0%,100%{transform:translate(0,0)}50%{transform:translate(-14px,10px)}}
+@keyframes fb2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(12px,-12px) scale(1.06)}}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.5)}}
+@keyframes bad{0%,28%{opacity:1}36%,92%{opacity:0}100%{opacity:1}}
+@keyframes fix{0%,30%{transform:scaleX(0)}50%,92%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes chip{0%,48%{opacity:0;transform:scale(.85)}56%,90%{opacity:1;transform:scale(1)}97%,100%{opacity:0;transform:scale(.85)}}
+.f1{animation:fa 9s ease-in-out infinite}
+.f2{animation:fb2 7s ease-in-out infinite}
+.ul,.hl,.fixbar{transform-box:fill-box;transform-origin:left center}
+.ul{animation:draw 1.1s .3s ease-out both}
+.hl{animation:draw 1.3s .5s ease-out both}
+.rg{animation:bob 3.4s ease-in-out infinite}
+.rs{animation:rise .7s ease-out both}
+.dot{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-in-out infinite}
+.bad{animation:bad 9s ease-in-out infinite}
+.fixbar{animation:fix 9s ease-in-out infinite}
+.chip{transform-box:fill-box;transform-origin:center;animation:chip 9s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="880" height="260" rx="22" fill="#C7DDFB"/>
+<circle class="fb f1" cx="790" cy="50" r="110" fill="#3B82F6" opacity=".3"/><circle class="fb f2" cx="840" cy="220" r="52" fill="#3B82F6" opacity=".45"/>
+<text x="40" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="2" fill="#1F2937" opacity=".7">IEEE CCWC  ·  2027</text>
+<text x="40" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#1F2937">Bounded Contexts or</text>
+<text x="40" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-style="italic" fill="#1F2937">Graph Communities?</text>
+<rect x="40" y="196" width="136" height="38" rx="19" fill="#DBEAFE"/>
+<text x="108.0" y="221" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1D4ED8">Accepted</text>
+</svg>

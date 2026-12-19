@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" role="img" aria-label="Akshay Sharma, Lead Member of Technical Staff at Salesforce, IEEE Senior Member">
+<style>
+@keyframes reveal{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-300px)}}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(-14px,10px)}}
+.rv{transform-box:fill-box;transform-origin:center;animation:reveal 1.5s .2s cubic-bezier(.2,.7,.2,1) both}
+.sub{animation:up .8s 1.3s ease-out both}
+.w1{animation:slide 5s linear infinite}
+.w2{animation:slide 8s linear infinite reverse}
+.fb{transform-box:fill-box;transform-origin:center;animation:drift 9s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="c"><rect class="rv" x="0" y="0" width="1200" height="230"/></clipPath>
+<clipPath id="wc"><rect x="270" y="178" width="660" height="36"/></clipPath></defs>
+<rect width="1200" height="230" rx="28" fill="#1B1F2A"/>
+<circle class="fb" cx="1120" cy="30" r="130" fill="#F7D56E" opacity=".35"/>
+<circle class="fb" cx="40" cy="230" r="100" fill="#BFDBFE" opacity=".45"/>
+<g clip-path="url(#c)"><text x="600" y="104" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#F3EFE4">Akshay Sharma</text></g>
+<g clip-path="url(#wc)">
+<g transform="translate(0 196)"><path class="w2" d="M0 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0" fill="none" stroke="#BFDBFE" stroke-width="5" stroke-linecap="round" opacity=".9"/></g>
+<g transform="translate(-150 194)"><path class="w1" d="M0 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0 q75 13 150 0 q75 -13 150 0" fill="none" stroke="#F2B544" stroke-width="5" stroke-linecap="round"/></g>
+</g>
+<text class="sub" x="600" y="158" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#A8B0BF">Lead Member of Technical Staff @ Salesforce  ·  IEEE Senior Member</text>
+</svg>
