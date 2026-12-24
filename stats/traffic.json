@@ -485,6 +485,10 @@
         "2026-12-22": {
           "count": 140,
           "uniques": 26
+        },
+        "2026-12-23": {
+          "count": 55,
+          "uniques": 22
         }
       },
       "clones": {
@@ -643,16 +647,20 @@
         "2026-12-22": {
           "count": 409,
           "uniques": 110
+        },
+        "2026-12-23": {
+          "count": 209,
+          "uniques": 79
         }
       },
       "totals": {
         "views": {
-          "count": 2350,
-          "daily_uniques_summed": 670
+          "count": 2405,
+          "daily_uniques_summed": 692
         },
         "clones": {
-          "count": 6422,
-          "daily_uniques_summed": 1845
+          "count": 6631,
+          "daily_uniques_summed": 1924
         }
       }
     },
@@ -3765,6 +3773,10 @@
         "2026-12-22": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-23": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -3923,6 +3935,10 @@
         "2026-12-22": {
           "count": 2,
           "uniques": 2
+        },
+        "2026-12-23": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "totals": {
@@ -7045,6 +7061,10 @@
         "2026-12-22": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-23": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -7203,6 +7223,10 @@
         "2026-12-22": {
           "count": 2,
           "uniques": 2
+        },
+        "2026-12-23": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "totals": {
@@ -9841,6 +9865,6 @@
       }
     }
   },
-  "updated": "2026-12-23T12:28:37Z",
+  "updated": "2026-12-24T12:37:29Z",
   "note": "Daily views and clones per repo, kept beyond GitHub's 14-day window. daily_uniques_summed adds each day's unique visitors, so a person who returns on another day is counted again."
 }
