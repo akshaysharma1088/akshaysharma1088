@@ -1,8 +1,8 @@
 {
-  "total_downloads": 21846,
-  "total_formatted": "21.8k",
+  "total_downloads": 21998,
+  "total_formatted": "22.0k",
   "packages": {
-    "dataranger": 15712,
-    "pipeverify": 6134
+    "dataranger": 15810,
+    "pipeverify": 6188
   }
 }
